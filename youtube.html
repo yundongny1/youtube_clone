@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title> YouTube.com Clone</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles/video.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/general.css">
+    <link rel="stylesheet" href="styles/sidebar.css">
+  </head>
+  <body>
+
+    <header class="header">
+      <div class="left-section">
+        <img class = "hamburger-menu" src="thumbnails/icon/hamburger-menu.svg">
+        <img class = "youtube-logo" src="thumbnails/icon/youtube-logo.svg">
+      </div>
+
+      <div class="middle-section">
+        <input class="search-bar" type="text" placeholder="Search">
+        <button class="search-button">
+          <img class="search-icon" src="thumbnails/icon/search.svg">
+          <div class="tooltip">Search</div>
+        </button>
+        <button class="voice-search-button">
+          <img class="voice-search-icon" src="thumbnails/icon/voice-search-icon.svg">
+          <div class="tooltip">Search with your voice</div>
+        </button>
+      </div>
+
+      <div class="right-section">
+        <div class="upload-icon-container">
+          <img class="upload-icon" src="thumbnails/icon/upload.svg">
+          <div class="tooltip">Create</div>
+        </div>
+        <div class="youtube-apps-icon-container">
+          <img class="youtube-apps-icon" src="thumbnails/icon/youtube-apps.svg">
+          <div class="tooltip">Apps</div>
+        </div>
+        <div class="notifications-icon-container">
+          <img class="notifications-icon" src="thumbnails/icon/notifications.svg">
+          <div class="notifications-count">3</div>
+          <div class="tooltip">Notifications</div>
+        </div>
+        <img class="current-user-pic" src="thumbnails/channel_pictures/justin.jpg">
+      </div>
+    </header>
+
+    <nav class="sidebar">
+      <div class="sidebar-link">
+        <img src="thumbnails/icon/home.svg">
+        <div>Home</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="thumbnails/icon/explore.svg">
+        <div>Explore</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="thumbnails/icon/subscriptions.svg">
+        <div>Subscriptions</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="thumbnails/icon/originals.svg">
+        <div>Originals</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="thumbnails/icon/youtube-music.svg">
+        <div>YouTube Music</div>
+      </div>
+      <div class="sidebar-link">
+        <img src="thumbnails/icon/library.svg">
+        <div>Library</div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="video-grid">
+          <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=6PNqNcqSVJY" target="_blank">
+              <img class="thumbnail" src="thumbnails/just in time.avif">
+            </a>
+            <div class="video-time">4:41</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/channel/UCJ-FRbWianyv9q-Ly9whFQQ" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/nina.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title">
+                <a href="https://www.youtube.com/watch?v=6PNqNcqSVJY" target="_blank"> Just in Time (Live - Montreux Jazz Festival 1968) </a> 
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/channel/UCJ-FRbWianyv9q-Ly9whFQQ" target="_blank">
+                  Nina Simone
+                </a>
+              </p>
+              <p class="video-stats"> 18K views &#183; 4 years ago</p>
+            </div>
+          </div>
+          </div>
+
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href ="https://www.youtube.com/watch?v=wuwBy6Hc_l8" target="_blank">
+              <img class="thumbnail" src="thumbnails/see the sky about to rain.avif">
+            </a>
+            <div class="video-time">5:03</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href = "https://www.youtube.com/channel/UC8gbK8uoqKhlACSeenUPkFQ" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/neil_young.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+                <p class="video-title">
+                  <a href ="https://www.youtube.com/watch?v=wuwBy6Hc_l8" target="_blank">
+                    See the Sky About to Rain (2016 Remaster)
+                  </a>
+                </p>
+              <p class="video-author"> 
+                <a href = "https://www.youtube.com/channel/UC8gbK8uoqKhlACSeenUPkFQ" target="_blank">
+                  neilyoungchannel 
+                </a>
+              </p>
+              <p class="video-stats"> 850K views &#183; 8 years ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href ="https://www.youtube.com/watch?v=czTksCF6X8Y" target="_blank">
+              <img class="thumbnail" src="thumbnails/spiderman 2.avif">
+            </a>
+            <div class="video-time">1:27</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href = "https://www.youtube.com/@bewaretheconficker" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/nick_cagnetti.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title">
+                <a href ="https://www.youtube.com/watch?v=czTksCF6X8Y" target="_blank">
+                  Spider-Man 2: The Game Pizza Theme 
+                </a>
+              </p>
+              <p class="video-author">
+                <a href = "https://www.youtube.com/@bewaretheconficker" target="_blank">
+                  Nick Cagnetti
+                </a>
+              </p>
+              <p class="video-stats"> 25M views &#183; 14 years ago</p>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href ="https://www.youtube.com/watch?v=oRgDfvB4muU" target="_blank">
+              <img class="thumbnail" src="thumbnails/shinchan_blues.avif">
+            </a>
+            <div class="video-time">2:42</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <img class="profile-picture" src = "thumbnails/channel_pictures/release-topic.jpg" class="thumbnail">
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href ="https://www.youtube.com/watch?v=oRgDfvB4muU" target="_blank">
+                  Kitasaitama blues
+                </a>
+              </p>
+              <p class="video-author"> 
+                <a href="https://www.youtube.com/channel/UCEqSJjzNYBvZDTQN08Mq3rg" target ="_blank">
+                  Release - Topic 
+                </a>
+              </p>
+              <p class="video-stats"> 168K views &#183; 1 year ago</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=azB-_MlmhfI" target="_blank">
+              <img class="thumbnail" src="thumbnails/obituary.avif">
+            </a>
+            <div class="video-time">3:31</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/channel/UCkSDY7L1xmwAS2jmifzaUww" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/alexandre_desplat.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title">
+                <a href="https://www.youtube.com/watch?v=azB-_MlmhfI" target="_blank"> 
+                  Obituary 
+                  </a>
+                </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/channel/UCkSDY7L1xmwAS2jmifzaUww" target="_blank">
+                  Alexandre Desplat - Topic
+                </a>
+              </p>
+              <p class="video-stats"> 1.6M views &#183; 3 years ago</p>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=DtL_giO-EB8" target="_blank">
+              <img class="thumbnail" src="thumbnails/patrick_seahorse.avif">
+            </a>
+            <div class="video-time">4:26</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/@SystemFormat/featured" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/systemformat.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=DtL_giO-EB8" target="_blank">
+                  Patrick on a seahorse listening to fly me to the moon
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/@SystemFormat/featured" target="_blank">
+                  SystemFormat
+                </a>
+              </p>
+              <p class="video-stats"> 12M views &#183; 6 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=HAtWd_7ZpF8" target="_blank">
+              <img class="thumbnail" src="thumbnails/sufjan.avif">
+            </a>
+            <div class="video-time">10:00</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/@Andgtome" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/andre_tome.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=HAtWd_7ZpF8" target="_blank">
+                  Sufjan Stevens - Untitled (piano)
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/@Andgtome" target="_blank">
+                  André Tomé
+                </a>
+              </p>
+              <p class="video-stats"> 1.1M views &#183; 13 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=EGq-9pC_5AM" target="_blank">
+              <img class="thumbnail" src="thumbnails/mache_dich.avif">
+            </a>
+            <div class="video-time">5:52</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/@bach" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/netherlands_bach_society.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=EGq-9pC_5AM" target="_blank">
+                  Bach - Mache dich, mein Herze, rein from St Matthew Passion BWV 244 | Netherlands Bach Society
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/@bach" target="_blank">
+                  Netherlands Bach Society
+                </a>
+              </p>
+              <p class="video-stats"> 310K views &#183; 6 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=rEf85cCQY3M" target="_blank">
+              <img class="thumbnail" src="thumbnails/all of a sudden i miss everyone.avif">
+            </a>
+            <div class="video-time">3:40</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/channel/UCbEPHUUi5JgsLMfA6S_R-Yg" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/explosions_in_the_sky.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=rEf85cCQY3M" target="_blank">
+                  So Long, Lonesome
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/channel/UCbEPHUUi5JgsLMfA6S_R-Yg" target="_blank">
+                  Explosions In The Sky
+                </a>
+              </p>
+              <p class="video-stats"> 259K views &#183; 10 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=L_jWHffIx5E" target="_blank">
+              <img class="thumbnail" src="thumbnails/all star.avif">
+            </a>
+            <div class="video-time">3:57</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/channel/UCney_E5ANuRPZqOaIuAwz2A" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/smashmouth.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=L_jWHffIx5E" target="_blank">
+                  Smash Mouth - All Star
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/channel/UCney_E5ANuRPZqOaIuAwz2A" target="_blank">
+                  SMASH MOUTH
+                </a>
+              </p>
+              <p class="video-stats"> 535M views &#183; 15 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=5WeYBxFrQpo" target="_blank">
+              <img class="thumbnail" src="thumbnails/music for indigo.avif">
+            </a>
+            <div class="video-time">21:12</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/channel/UCiKxQx4KdX-s903aZMDj7Hg" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/adrienne_lenker.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=5WeYBxFrQpo" target="_blank">
+                  music for indigo
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/channel/UCiKxQx4KdX-s903aZMDj7Hg" target="_blank">
+                  Adrianne Lenker
+                </a>
+              </p>
+              <p class="video-stats"> 386K views &#183; 4 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=ioMUH0zpqMM" target="_blank">
+              <img class="thumbnail" src="thumbnails/smoking dreams.avif">
+            </a>
+            <div class="video-time">3:57</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/channel/UChKgFE-pMJi52aWFlAJJwyA" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/jazzy fact.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=ioMUH0zpqMM" target="_blank">
+                  Smoking Dreams
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/channel/UChKgFE-pMJi52aWFlAJJwyA" target="_blank">
+                  Jazzyfact - Topic
+                </a>
+              </p>
+              <p class="video-stats"> 11M views &#183; 4 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=RGVmhrfQqzg" target="_blank">
+              <img class="thumbnail" src="thumbnails/flightless bird.avif">
+            </a>
+            <div class="video-time">4:09</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/@subpop" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/subpop.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=RGVmhrfQqzg" target="_blank">
+                  Iron & Wine - Flightless Bird, American Mouth
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/@subpop" target="_blank">
+                  Sub Pop
+                </a>
+              </p>
+              <p class="video-stats"> 5.9M views &#183; 8 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=NJea386275c" target="_blank">
+              <img class="thumbnail" src="thumbnails/wusyaname.avif">
+            </a>
+            <div class="video-time">4:26</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/channel/UCsQBsZJltmLzlsJNG7HevBg" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/tyler the creator.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=NJea386275c" target="_blank">
+                  Tyler, The Creator - WUSYANAME (Official Video)
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/channel/UCsQBsZJltmLzlsJNG7HevBg" target="_blank">
+                  Tyler, The Creator
+                </a>
+              </p>
+              <p class="video-stats"> 22M views &#183; 4 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=I3FqcXxFhQw" target="_blank">
+              <img class="thumbnail" src="thumbnails/ohhyuk.avif">
+            </a>
+            <div class="video-time">2:02</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/@KBSKpop" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/kbskpop.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=I3FqcXxFhQw" target="_blank">
+                  유희열의 스케치북 - 오혁이 부르는 첨밀밀OST ‘月亮代表我的心‘ (월량대표아적심).20161203
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/@KBSKpop" target="_blank">
+                  KBS Kpop
+                </a>
+              </p>
+              <p class="video-stats"> 2.4M views &#183; 8 years ago</p>
+            </div>
+          </div>
+        </div>
+        
+        <div class="video-preview">
+          <div class="thumbnail-row">
+            <a href="https://www.youtube.com/watch?v=1SiLiFrZJ74" target="_blank">
+              <img class="thumbnail" src="thumbnails/knees.avif">
+            </a>
+            <div class="video-time">4:19</div>
+          </div>
+          
+          <div class="video-info-grid">
+            <div class="channel-picture">
+              <a href="https://www.youtube.com/@1theK" target="_blank">
+                <img class="profile-picture" src = "thumbnails/channel_pictures/1thek.jpg" class="thumbnail">
+              </a>
+            </div>
+            
+            <div class="video-info">
+              <p class="video-title"> 
+                <a href="https://www.youtube.com/watch?v=1SiLiFrZJ74" target="_blank">
+                  [IU(아이유)] 무릎(Knees)
+                </a>
+              </p>
+              <p class="video-author">
+                <a href="https://www.youtube.com/@1theK" target="_blank">
+                  1theK (원더케이)
+                </a>
+              </p>
+              <p class="video-stats"> 3.6M views &#183; 10 years ago</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+  </body>
+</html>
